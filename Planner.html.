@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Planner Corpo em Harmonia</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Dancing+Script&family=Lora:wght@700&family=Montserrat:wght@400&family=Quicksand&display=swap');
+
+  body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: #F9F7F3;
+    color: #444444;
+    margin: 0;
+    padding: 0;
+  }
+  h1, h2, h3 {
+    font-family: 'Lora', serif;
+    color: #6B7A5B;
+    text-align: center;
+    margin-bottom: 5px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+  h3 {
+    font-size: 20px;
+    margin-top: 20px;
+  }
+  p {
+    line-height: 1.6;
+    margin: 5px 0;
+  }
+  .subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    color: #444444;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .quote {
+    font-family: 'Dancing Script', cursive;
+    font-size: 18px;
+    text-align: center;
+    margin: 15px 0;
+    color: #CFA28A;
+  }
+  .page {
+    page-break-after: always;
+    padding: 40px;
+  }
+  .section {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #B8C4B0;
+    border-radius: 10px;
+    background-color: #ffffff;
+  }
+  ul {
+    list-style-type: square;
+    margin-left: 20px;
+  }
+  .checklist li {
+    margin: 5px 0;
+  }
+  .daily-block {
+    margin-bottom: 15px;
+    border: 1px solid #B8C4B0;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #ffffff;
+  }
+</style>
+</head>
+<body>
+
+<!-- Capa -->
+<div class="page">
+  <h1>🌿 MÉTODO CORPO EM HARMONIA</h1>
+  <h2>Transformação em 90 Dias</h2>
+  <div class="subtitle">Corpo leve. Mente em paz. Alma em equilíbrio.</div>
+  <div class="quote">“Cada dia é uma nova chance de recomeçar.”</div>
+</div>
+
+<!-- Introdução -->
+<div class="page">
+  <h1>Introdução</h1>
+  <div class="section">
+    <p>Durante os próximos 90 dias, você será guiada por quatro pilares:</p>
+    <ul>
+      <li>🌿 Movimento Consciente</li>
+      <li>🌾 Nutrição em Harmonia</li>
+      <li>🌸 Mente e Emoção Alinhadas</li>
+      <li>🌞 Ritmo e Consistência</li>
+    </ul>
+    <div class="quote">“Cada dia é uma semente. Plante presença, colha transformação.”</div>
+  </div>
+</div>
+
+<!-- Semanas 1 a 12 -->
+<!-- Exemplo de semana, replicar e adaptar -->
+<script>
+const weeks = [
+  {num:1, tema:"Despertar o corpo e a presença", foco:"Reconexão e leveza", afirmacao:"Eu escolho recomeçar com amor.", desafio:"5 dias de autocuidado mínimo."},
+  {num:2, tema:"Libere o peso que não é seu", foco:"Desintoxicação física e mental", afirmacao:"Eu libero o que não me serve mais.", desafio:"3 dias sem reclamar."},
+  {num:3, tema:"Aprender a ouvir o corpo", foco:"Autopercepção e clareza", afirmacao:"Meu corpo fala, e eu escuto com amor.", desafio:"7 dias sem se julgar."},
+  {num:4, tema:"Confiança e disciplina amorosa", foco:"Estabilidade e autoestima", afirmacao:"Eu sou capaz e consistente.", desafio:"Cumprir ritual matinal 5 dias."},
+  {num:5, tema:"Fazer o simples todos os dias", foco:"Constância e disciplina suave", afirmacao:"Eu sigo com leveza e constância.", desafio:"7 dias cumprindo ritual matinal."},
+  {num:6, tema:"Cuidar do corpo como um templo", foco:"Autocuidado e energia", afirmacao:"Meu corpo é sagrado.", desafio:"5 dias sem pular treino."},
+  {num:7, tema:"Equilíbrio emocional e autocontrole", foco:"Calma e presença", afirmacao:"Sou calma e centrada.", desafio:"7 dias sem se comparar."},
+  {num:8, tema:"Ser a própria motivação", foco:"Autonomia e consistência", afirmacao:"Eu sou minha melhor inspiração.", desafio:"1 dia de silêncio interno."},
+  {num:9, tema:"O corpo que reflete sua essência", foco:"Integração e presença", afirmacao:"Eu honro meu processo.", desafio:"1 foto por dia celebrando o corpo."},
+  {num:10, tema:"Sentir-se viva e em movimento", foco:"Energia e vitalidade", afirmacao:"Eu vibro energia e vitalidade.", desafio:"Gratidão antes de cada refeição."},
+  {num:11, tema:"Sou a criadora do meu equilíbrio", foco:"Manifestação e foco", afirmacao:"Eu me transformei e continuo evoluindo.", desafio:"Compartilhar evolução."},
+  {num:12, tema:"Corpo em harmonia, alma em paz", foco:"Celebração e consolidação", afirmacao:"Eu sou harmonia.", desafio:"Criar seu Ritmo 90+."}
+];
+
+weeks.forEach(w=>{
+  document.write('<div class="page">');
+  document.write('<h1>Semana '+w.num+'</h1>');
+  document.write('<div class="section">');
+  document.write('<h3>Tema: '+w.tema+'</h3>');
+  document.write('<p><strong>Foco:</strong> '+w.foco+'</p>');
+  document.write('<p><strong>Afirmação da semana:</strong> '+w.afirmacao+'</p>');
+  document.write('<p><strong>Checklist / Plano:</strong></p><ul class="checklist"><li>Movimento diário</li><li>Alimentação equilibrada</li><li>Momento de silêncio</li><li>Ritual da semana</li></ul>');
+  document.write('<p><strong>Desafio:</strong> '+w.desafio+'</p>');
+  document.write('<p><strong>Reflexão da semana:</strong> Como me senti? O que aprendi? O que posso melhorar?</p>');
+  document.write('</div>');
+  document.write('</div>');
+});
+</script>
+
+<!-- Página diária modelo -->
+<div class="page">
+  <h1>Página Diária – Modelo</h1>
+  <div class="daily-block">
+    <h3>☀️ Manhã</h3>
+    <p>Intenção do dia: __________________________</p>
+    <p>Afirmação: __________________________</p>
+    <p>Movimento (min): ________</p>
+    <p>Meditação / Respiração (min): ________</p>
+  </div>
+  <div class="daily-block">
+    <h3>🌿 Durante o dia</h3>
+    <p>Pausa consciente: ( ) sim ( ) não</p>
+    <p>Alimentação equilibrada: ( ) sim ( ) não</p>
+    <p>Humor (1–10): ________</p>
+    <p>Nível de energia (1–10): ________</p>
+  </div>
+  <div class="daily-block">
+    <h3>🌙 Noite</h3>
+    <p>Alongamento / relaxamento: ( ) sim ( ) não</p>
+    <p>3 vitórias do dia: 1. ___ 2. ___ 3. ___</p>
+    <p>Gratidão: __________________________</p>
+  </div>
+</div>
+
+<!-- Página Final – Celebração -->
+<div class="page">
+  <h1>🌸 Celebração Final</h1>
+  <div class="section">
+    <p>O que conquistei nesses 90 dias: __________________________</p>
+    <p>O que aprendi: __________________________</p>
+    <p>Como me sinto agora: __________________________</p>
+    <p>Meu novo ritmo “90+”: __________________________</p>
+    <div class="quote">“A harmonia é o retorno ao seu estado natural.”</div>
+  </div>
+</div>
+
+</body>
+</html>
